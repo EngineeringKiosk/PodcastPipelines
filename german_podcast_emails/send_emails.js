@@ -43,7 +43,7 @@ let SMTP_PASS = "";
 
 // Email template
 const EMAIL_SUBJECT =
-  "{{podcast-name}} in der ersten großen deutschsprachigen Tech-Podcast-Umfrage";
+  "Endspurt bis 24. Dezember: Danke für über 300 Antworten! ({{podcast-name}})";
 // Variant line depending on whether the podcast agreed to take part (CSV column "Joined")
 const JOINED_LINE =
   "Vielen Dank, dass ihr euch bereit erklärt habt, mitzumachen!";

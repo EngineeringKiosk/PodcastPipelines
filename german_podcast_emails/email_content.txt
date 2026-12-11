@@ -1,33 +1,13 @@
 {{welcome}}
 
-wir haben etwas Spannendes für die deutschsprachige Tech-Podcast-Szene gestartet, und {{podcast_name}} ist mit dabei:
+vielen Dank! Dank eurer Unterstützung haben bei der Tech-Podcast-Umfrage schon über 300 Hörer:innen mitgemacht.
 
-** Die erste große Tech-Podcast-Umfrage im deutschsprachigen Raum ist live! **
+Die Umfrage läuft noch bis zum 24. Dezember. Es wäre super, wenn ihr die letzten Tage vor Weihnachten nutzt, um sie noch einmal zu bewerben, damit wir eine gute Datenlage für die Auswertung haben. Wie bereits angekündigt, bekommt ihr natürlich alle Daten, auch zur Hörerschaft von {{podcast_name}}.
 
-Wir wollen herausfinden, wie, wann und warum Menschen Tech-Podcasts hören und was unsere Hörer:innen wirklich bewegt. Damit wir alle daraus lernen, unsere Formate weiterentwickeln und Tech-Podcasts sichtbarer machen.
-
-Ehrlicherweise: Diese E-Mail hätte euch schon viel früher erreichen sollen. Euer Podcast ist aber irgendwie durchgerutscht. Sorry dafür! Umso mehr freuen wir uns, wenn ihr jetzt noch mit an Bord kommt.
-
-Die Umfrage läuft noch bis zum 24. Dezember. Alle Ergebnisse veröffentlichen wir offen, inklusive anonymisierter Auswertungen zur Hörerschaft der einzelnen Podcasts. Von der Community, für die Community.
-
-Unsere Bitte an euch: Macht Werbung für die Umfrage!
-Je mehr Hörer:innen mitmachen, desto aussagekräftiger wird das Bild unserer Szene, und davon profitieren wir alle. Am meisten bringt eine kurze Erwähnung in eurer nächsten Folge. Ein Link in Shownotes, Newsletter oder auf Social Media hilft zusätzlich.
-
-Links zum Teilen:
 https://engineeringkiosk.github.io/german-tech-podcast-survey/
-https://engineeringkiosk.dev/survey
 
-Gerne könnt ihr auch einen eigenen Weiterleitungs-Link über eure Podcast-Domain anlegen. Das klingt in einer Folge oft am natürlichsten.
-
-Textvorschlag zum Kopieren:
-"Wie hört die deutschsprachige Tech-Community Podcasts? Das will die erste große Tech-Podcast-Umfrage herausfinden, und wir sind mit dabei. Macht bis 24. Dezember mit, dauert nur ein paar Minuten..."
-
-Falls bei {{podcast_name}} in der Umfrage etwas nicht passt, etwa der Name, oder ihr Fragen habt, antwortet einfach auf diese E-Mail.
-
-Wir würden uns riesig freuen, wenn ihr dabei seid!
+Danke und schöne Feiertage!
 
 Viele Grüße
 Wolfi, Andy & Sarah
 für das Team der Tech-Podcast-Umfrage
-
-P.S. Ihr bekommt diese E-Mail als Teil der deutschsprachigen Tech-Podcast-Szene, die wir hier gesammelt haben: https://engineeringkiosk.dev/deutsche-tech-podcasts/
